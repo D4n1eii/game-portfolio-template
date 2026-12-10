@@ -169,7 +169,7 @@ const Portrait = styled.div`
 const Stats = styled.dl`
   display: flex;
   flex-wrap: wrap;
-  gap: 18px 36px;
+  gap: 50px 36px;
   margin: 12px 0 0;
   padding-top: 24px;
   border-top: 1px solid var(--line);
@@ -203,18 +203,26 @@ const Hero: React.FC = () => (
       <Copy>
         <Badge>
           <i />
-          {PersonalInfo.role}
-        </Badge>
+                    {PersonalInfo.role}
+                    <i />
+                    {PersonalInfo.educationMax}
+
+                </Badge>
+
         <Title>
           {PersonalInfo.headline} <em>{PersonalInfo.headlineHighlight}</em>
         </Title>
         <Lead>{PersonalInfo.introduction}</Lead>
-        <Actions>
-          <Button href="#games">See my games</Button>
-          <Button href="#contact" $variant="ghost">
-            Get in touch
-          </Button>
-        </Actions>
+        <Lead>{PersonalInfo.education}</Lead>
+                <Actions>
+                    <Button href="#games">See my games</Button>
+                    <Button href="#reel" $variant="ghost">
+                        Watch my reel
+                    </Button>
+                    <Button href="#contact" $variant="ghost">
+                        Get in touch
+                    </Button>
+                </Actions>
         <Socials>
           {socials.map((s) => (
             <a key={s.label} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.label} title={s.label}>

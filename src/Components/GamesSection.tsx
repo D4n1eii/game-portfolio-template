@@ -243,7 +243,9 @@ const GameCard: React.FC<{ game: Game; onOpen: () => void }> = ({ game, onOpen }
       </Cover>
       <Body>
         <h3>{game.name}</h3>
-        <p>{game.description}</p>
+              <p>{game.description}</p>
+              <p>{game.aiNote}</p>
+
         <ChipRow>
           {game.genres.slice(0, 3).map((g) => (
             <Chip key={g}>{g}</Chip>

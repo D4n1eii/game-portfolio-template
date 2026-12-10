@@ -133,6 +133,8 @@ const sections = [
   { id: "games", label: "Games" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
+   { id: "reel", label: "Reel" },
+
 ];
 
 const Nav: React.FC = () => {

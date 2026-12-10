@@ -7,54 +7,65 @@ const shots = (folder: string, files: string[]): MediaItem[] =>
 const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocookie.com/embed/${id}`, type: MediaType.YouTube });
 
 export const PersonalInfo: AboutMeData = {
-  name: "Your Name",
-  role: "Game Developer",
-  logo: undefined, // optional, e.g. "/images/logo.png". Without one, your initials are shown
-  headline: "Hi, I'm Your Name. I make",
-  headlineHighlight: "games people love to play.",
-  introduction: "A short intro about you: what you make, the engine and languages you use, and what you're working on right now.",
+  name: "Daniel Martins",
+  role: "2D Game Programmer",
+  logo: "/images/logo.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
+  headline: "Game Programmer for",
+  headlineHighlight: "2D Games",
+  introduction: "Hello, my name is Daniel. I'm from Portugal. I've been using Unity and C# to develop small 2D games. Currently working on a top-down pixel RPG.",
+  education: "I earned my Bachelor's degree in Informatics Engineering at the University of Aveiro between 2023 and 2026.",
+  educationExtended: "I earned my Bachelor's degree in Informatics Engineering at the University of Aveiro between 2023 and 2026. Took courses on Artificial Intelligence and Computer Graphics during my final 2 semesters.",
+  educationMax:"Bachelors in Informatics Engineering",
   image: "/images/Profile.jpg",
   aboutImage: undefined, // optional second photo for the About section, defaults to image
-  cvUrl: "/files/YOUR_CV.pdf", // set to undefined to hide the CV buttons
+  cvUrl: "/files/YOUR_CV.pdf.pdf", // set to undefined to hide the CV buttons
   aboutTitle: "A little about me",
-  bio: [
-    "Tell your story here. How did you get into making games, and what do you love about it?",
-    "Add a second paragraph about your experience: studios, teams, game jams, or the projects you're proudest of.",
-    "Finish with what you're looking for next, like a role, collaborations or freelance work.",
+    bio: [
+    "This is my portfolio where I keep my most important projects displayed."
   ],
   skills: [
-    { title: "Game development", items: ["Unity", "Gameplay programming", "Multiplayer", "Shaders", "Level design"] },
-    { title: "Engineering", items: ["C#", "C++", "TypeScript", "Git"] },
+    { title: "Game development", items: ["Unity", "Gameplay programming", "Level design"] },
+    { title: "Engineering", items: ["C#", "C++", "Python","Java","SQL", "Git","Github","2D Game Dev"] },
   ],
   stats: [
-    { value: "5+", label: "Years making games" },
-    { value: "4", label: "Games released" },
-    { value: "PC · Mobile", label: "Platforms" },
+    { value: "1", label: "Years making games" },
+    { value: "2", label: "Projects Developed" },
+    { value: "PC", label: "Platforms" },
+      { value: "Windows", label: "Operating Systems" },
+      { value: "English,Portuguese", label: "Fluent in" },
+
+
   ],
   contactText: "I'm open to game development roles and collaborations. If you're hiring or building something cool, reach out.",
 };
 
 // Shown in the hero and the contact section. Remove the ones you don't use. Icons: see src/iconPaths.ts
 export const socials: Link[] = [
-  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR_NAME" },
-  { icon: "github", label: "GitHub", url: "https://github.com/YOUR_NAME" },
-  { icon: "itch", label: "itch.io", url: "https://YOUR_NAME.itch.io" },
-  { icon: "email", label: "Email", url: "mailto:you@example.com" },
+  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/daniel-martins-3046723b4" },
+  { icon: "github", label: "GitHub", url: "https://github.com/D4n1eii" },
+  { icon: "itch", label: "itch.io", url: "https://d4n1eii.itch.io/" },
+  { icon: "udemy", label: "Udemy", url: "https://www.udemy.com/user/daniel-andrade-martins-2/" },
+  { icon: "email", label: "Email", url: "mailto:daniel.andrade.martinsdd123bse@gmail.com" },
+  { icon: "mastodon", label: "Mastodon", url: "https://mastodon.social/@d4n1eii" },
+  { icon: "linktree", label: "Linktree", url: "https://linktr.ee/d4n1eii" },
+  { icon: "phone", label: "Phone", url: "tel:+351924490396" },
+  { icon: "airwiggles", label: "Airwiggles", url: "https://www.airwiggles.com/u/0a884372" },
+
 ];
 
 // Optional big showcase for your main game. Set to undefined to hide it.
 // It plays the game's first YouTube video. poster and logo are optional images.
 export const featured: Featured | undefined = {
-  game: "Your Main Game",
+  game: "PixelRPG",
 };
 
 export const games: Game[] = [
   {
-    name: "Your Main Game",
-    description: "A short pitch for your game. What does the player do, and why is it fun? Two or three sentences are plenty.",
-    genres: ["Action", "Shooter", "3D"],
+    name: "PixelRPG",
+    description: "Small top-down pixel rpg.",
+    genres: ["RPG", "Top-down", "2D","Pixel Art"],
     kind: "original",
-    platforms: [Platform.Windows, Platform.Web],
+    platforms: [Platform.Windows],
     engine: GameEngine.Unity,
     links: [
       { icon: "steam", label: "Wishlist on Steam", url: "https://store.steampowered.com/" },
@@ -62,7 +73,7 @@ export const games: Game[] = [
     ],
     media: [video("eDHgjaKh5f4"), ...shots("GAME_NAME", ["Screenshot_1.jpg", "Screenshot_2.jpg", "Screenshot_3.jpg", "Screenshot_4.jpg"])],
   },
-  {
+  /*{
     name: "Game Jam Entry",
     description: "Made in 48 hours for a game jam. Mention the theme and what you built.",
     genres: ["Puzzle", "2D"],
@@ -72,30 +83,64 @@ export const games: Game[] = [
     links: [{ icon: "itch", label: "Play on itch.io", url: "https://YOUR_NAME.itch.io/YOUR_GAME" }],
     source: { name: "Global Game Jam", url: "https://globalgamejam.org/" },
     media: shots("GAME_NAME", ["Screenshot_2.jpg", "Screenshot_1.jpg"]),
-  },
+  },*/
+
   {
-    name: "Mobile Game",
-    description: "A mobile game with its store links and source code.",
-    genres: ["Casual", "Idle"],
+    name: "Ingredient Mixing Game",
+    description: "A game where you're tasked with brewing 25 potions, combining 2 ingredients to brew an unique potion.",
+    aiNote: "Moderate AI usage while programming.",
+    genres: ["Card Game", "2D"],
     kind: "original",
-    platforms: [Platform.iOS, Platform.Android],
+    platforms: [Platform.Windows],
     engine: GameEngine.Unity,
     links: [
-      { icon: "googleplay", label: "Google Play", url: "https://play.google.com/" },
-      { icon: "appstore", label: "App Store", url: "https://www.apple.com/app-store/" },
-      { icon: "github", label: "Source code", url: "https://github.com/YOUR_NAME/YOUR_REPO" },
+      { icon: "itch", label: "Itch.io", url: "https://d4n1eii.itch.io/ingredient-mixing-game" },
+      { icon: "github", label: "Source code", url: "https://github.com/D4n1eii/Ingredient-Mixing-Game" },
     ],
-    media: shots("GAME_NAME", ["Screenshot_3.jpg", "Screenshot_4.jpg"]),
+    //media: shots("GAME_NAME", ["Screenshot_3.jpg", "Screenshot_4.jpg"]),
+    media: [
+        video("tKfrZXJbx60"),
+        ...shots("INGREDIENT-MIXING-GAME", ["Screenshot_1.jpg", "Screenshot_2.jpg"]),
+    ],
   },
   {
-    name: "Course Project",
-    description: "Something you built while learning. Credit the course with the source field.",
-    genres: ["Platformer"],
+    name: "Astro Assault Clone",
+    description: "Developed using Unity and C#, this project was created while following a Udemy course focused on game development.",
+    aiNote: "Minimal AI usage while programming.",
+    genres: ["Shooter","2D"],   
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
-    links: [{ icon: "github", label: "Source code", url: "https://github.com/YOUR_NAME/YOUR_REPO" }],
-    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-    media: shots("GAME_NAME", ["Screenshot_4.jpg", "Screenshot_2.jpg"]),
+    links: [
+        { icon: "itch", label: "Itch.io", url: "https://d4n1eii.itch.io/astro-assault-gameudemy" },
+        { icon: "github", label: "Source code", url: "https://github.com/D4n1eii/Astro-Assault" },
+    ],
+    source: { name: "Learn To Write 2D Games with C# and Unity", url: "https://www.udemy.com/course/unity-game-developers-masterclass-write-games-using-c" },
+    //media: shots("GAME_NAME", ["Screenshot_4.jpg", "Screenshot_2.jpg"]),
+    //media: [video("YOUR_YOUTUBE_ID")],
+    media: [
+        video("-T5Pe6VXjYI"),
+        ...shots("ASTRO-ASSAULT-CLONE", ["Screenshot_1.jpg", "Screenshot_2.jpg"]),
+    ],
   },
 ];
+
+
+
+export interface ShowreelData {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  youtubeId?: string; // e.g., "dQw4w9WgXcQ"
+  videoUrl?: string;  // optional local MP4 fallback, e.g., "/videos/showreel.mp4"
+  poster?: string;    // optional thumbnail image for local MP4
+  highlights?: string[];
+}
+
+export const showreel: ShowreelData = {
+  eyebrow: "Showreel",
+  title: "Gameplay & Engine Reel (2026)",
+  lead: "A quick compilation of gameplay systems, combat mechanics, and Unity prototypes I've built.",
+  youtubeId: "YOUR_YOUTUBE_VIDEO_ID",
+  highlights: ["Unity C#", "2D"],
+};

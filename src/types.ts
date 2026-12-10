@@ -44,6 +44,7 @@ export interface Link {
 export interface Game {
   name: string;
   description: string;
+  aiNote?: string;
   genres: string[];
   kind: GameKind;
   platforms: Platform[];
@@ -67,6 +68,10 @@ export interface AboutMeData {
   headline: string;
   headlineHighlight: string;
   introduction: string;
+  education: string;
+    educationExtended: string;
+    educationMax: string;
+
   image: string;
   aboutImage?: string;
   cvUrl?: string;

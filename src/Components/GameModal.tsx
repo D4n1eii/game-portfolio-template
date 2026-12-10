@@ -348,6 +348,8 @@ const GameModal: React.FC<GameModalProps> = ({ game, startIndex = 0, onClose }) 
             <dd>{game.platforms.join(", ")}</dd>
             <dt>Engine</dt>
             <dd>{game.engine}</dd>
+            <dt>AI Usage</dt>
+            <dd>{game.aiNote}</dd>
             {game.source && (
               <>
                 <dt>Made for</dt>

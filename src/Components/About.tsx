@@ -87,7 +87,7 @@ const About: React.FC = () => (
         {PersonalInfo.bio.map((p) => (
           <p key={p}>{p}</p>
         ))}
-
+        <p>{PersonalInfo.educationExtended}</p>
         <Skills>
           {PersonalInfo.skills.map((group) => (
             <div key={group.title}>

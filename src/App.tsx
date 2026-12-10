@@ -6,14 +6,20 @@ import GamesSection from "./Components/GamesSection";
 import About from "./Components/About";
 import Contact from "./Components/Contact";
 import Footer from "./Components/Footer";
+import Showreel from "./Components/ShowReel";
+import FavoriteGames from "./Components/FavoriteGames";
+
 
 const App: React.FC = () => (
   <>
     <Nav />
     <main>
       <Hero />
+      <Showreel />
       <Featured />
-      <GamesSection />
+            <GamesSection />
+            <FavoriteGames />
+
       <About />
       <Contact />
     </main>
